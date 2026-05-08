@@ -1,4 +1,4 @@
-1. About the Project
+**1. About the Project**
 
 This is a Meta Ad Performance Dashboard built using Power BI Desktop
 The dashboard tracks Meta advertising campaigns running on Facebook and Instagram
@@ -9,7 +9,8 @@ The data is pulled from 5 tables — ad_events, ads, campaigns, users, and a spe
 All these tables are connected to each other through relationships, forming a proper data model
 
 
-2. Key Insights
+**2. Key Insights**
+
 Overall Numbers (across all months):
 
 Total Impressions — 73.2K (how many times ads were shown)
@@ -19,7 +20,7 @@ Total Purchases — 455 with a Purchase Rate of 0.62%
 Conversion Rate — 5.20%
 Total Budget Spent — 2.19M with an Average Budget of 50K per campaign
 
-3. Business Problem
+**3. Business Problem**
 
 The business was spending the same budget (avg. 50K/month) every single month
 Impressions, clicks, and engagements were still coming in during August
@@ -30,7 +31,8 @@ Without a proper dashboard, this kind of drop would go unnoticed until significa
 The core question was — "Why are people engaging but not buying in August?"
 
 
-4. Reason (Root Causes of the Drop)
+**4. Reason (Root Causes of the Drop)**
+
 a) Massive Drop in Clicks:
 
 Clicks fell from 6.9K (July) to 1.6K (August) — fewer people even reached the purchase page
@@ -65,7 +67,8 @@ Since engagement is still decent in August, push offers or deals during peak hou
 Urgency-based messaging (e.g., "Offer ends today") can convert engaged users into buyers
 
 
-6. Concepts Used
+**6. Concepts Used**
+
 a) Data Modeling:
 
 5 tables connected through relationships — ad_events, ads, campaigns, users, Parameter
