@@ -1,4 +1,4 @@
-**1. About the Project**
+*****1. About the Project*****
 
 This is a Meta Ad Performance Dashboard built using Power BI Desktop
 The dashboard tracks Meta advertising campaigns running on Facebook and Instagram
